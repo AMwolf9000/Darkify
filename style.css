@@ -1,0 +1,28 @@
+* {
+	color: white !important;
+	background-color: transparent !important;
+	border-color: white !important;
+	outline-color: white !important;
+	text-decoration-color: currentColor !important;
+	text-emphasis-color: currentColor !important;
+	
+	caret-color: white !important;
+	
+	column-rule-color: currentColor !important;
+	row-rule-color: currentColor !important;			
+
+	scrollbar-color: rgb(42, 42, 42) rgb(106, 106, 106) !important;
+}
+body, html {
+	background-color: black !important;
+}
+a {
+	color: blue !important;
+}
+a:visited {
+	color: purple !important;
+}
+img, video, svg {
+	filter: brightness(0.7) !important;
+}
+

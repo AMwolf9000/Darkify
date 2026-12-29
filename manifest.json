@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Darkify",
+  "description": "adds dark contrast to websites with stylesheet parsing and active elemenet observation.",
+  "version": "2.0.0",
+  
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage",
+	"webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  
+  "action": {
+	"default_title": "enable/disable for site"
+  }
+}
